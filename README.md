@@ -41,9 +41,10 @@
 
 ## 🎓 Certifications & Credentials
 
-- ITIL 4 Foundation
-- WGU Frontend Development
-- WGU Backend Development
+- AWS Certified AI Practitioner (AIF-C01)
 - AWS Certified Cloud Practitioner (CLF-C02)
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 - Microsoft Certified: Azure AI Fundamentals (AI-900)
+- ITIL 4 Foundation
+- WGU Frontend Development
+- WGU Backend Development
